@@ -38,7 +38,7 @@ scikit-learn==1.9.1
 joblib==1.6.0
 threadpoolctl==3.7.0
 matplotlib==3.11.2
-PyYAML==6.0.3
+PyYAML==6.0.4
 pytest==9.1.1
 
 # --- classical ML extras: hyperparameter-tuning, explainability, recommender-systems ---
